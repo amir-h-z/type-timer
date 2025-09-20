@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <title>Learn JS</title>
+    <style>
+        @font-face {
+            font-family: 'Yekan Bakh FaNum';
+            src: url('font/Yekan Bakh FaNum 04 Regular.ttf') format('truetype');
+            font-weight: 400; /* نرمال */
+            font-style: normal;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: 'Yekan Bakh FaNum';
+            src: url('font/Yekan Bakh FaNum 06 Bold.ttf') format('truetype');
+            font-weight: 700; /* بولد */
+            font-style: normal;
+            font-display: swap;
+        }
+
+        body, p, input, button {
+            font-family: 'Yekan Bakh FaNum', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(-45deg, var(--gradient-end), var(--gradient-start));
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        :root {
+            --gradient-start: #3a5a40;
+            --gradient-end: #344e41;
+            --title: #588157;
+            --primary-body: #a3b18a;
+            --secondary-body: #dad7cd;
+        }
+        .btn {
+            background-color: var(--title);
+            border: none;
+            height: 50px;
+            width: 50px;
+            border-radius: 8px;
+            padding: 10px;
+        }
+        .btn:hover {
+            background-color: #4a6949;
+        }
+        .btn:active {
+            border: 1px solid var(--secondary-body);
+        }
+        .icon {
+            color: var(--secondary-body);
+        }
+
+        input{
+            width: 400px;
+            height: 50px;
+            font-size: 24px;
+            border-radius: 8px;
+            background-color: var(--title);
+            color: var(--secondary-body);
+            border: none;
+            padding: 0 8px 0 8px;
+            caret-color: var(--secondary-body);
+
+        }
+        input:focus{
+            outline: none;
+            border: 1px solid var(--secondary-body);
+        }
+        input::placeholder {
+            color: var(--secondary-body);
+            opacity: 50%;
+        }
+        input:focus::placeholder {
+            color: transparent;
+        }
+
+
+    </style>
+
+</head>
+<body>
+    <div style="height: 300px; display: flex; flex-direction: row; align-items: center; justify-content: space-between; padding: 0 100px 0 100px">
+        <p style="color: var(--title); font-size: 70px; font-weight: bold">تست سرعت تایپ</p>
+        <p style="color: var(--primary-body) ; font-size:24px; font-weight: normal; width: 700px; text-align: center; ">    در این بخش می‌توانید مهارت تایپ خود را بسنجید. تست سرعت تایپ به شما نشان می‌دهد که
+            در هر دقیقه چند کلمه می‌نویسید و دقت شما در تایپ چقدر است. هر چه سریع‌تر و دقیق‌تر تایپ کنید،
+            امتیاز بالاتری کسب خواهید کرد. این تمرین می‌تواند به بهبود سرعت نوشتن، افزایش تمرکز و تقویت حافظه کمک کند.</p>
+    </div>
+
+    <div style="padding: 0 400px 0 400px">
+        <div style="display: flex; flex-direction: row; align-items: center; justify-content: space-between">
+            <p style="font-size: 24px; color: var(--secondary-body)">متن مقابل را بنویسید.</p>
+            <p id="text" style="font-size: 24px; color: var(--secondary-body); background-color: var(--title); padding: 8px; border-radius: 8px">این یک متن تستی است</p>
+        </div>
+
+
+
+        <div style="display: flex; flex-direction: row; align-items: center; justify-content: space-between">
+            <div style="display: flex; flex-direction: row; align-items: center; gap: 8px">
+                <input id="input" placeholder="تایپ کنید" autofocus>
+                <button id="restart" class="btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6"> <path class="icon" stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99" /> </svg>
+                </button>
+            </div>
+            <p id="stopwatch" style="font-size: 32px; color: var(--secondary-body)">00:00:00</p>
+        </div>
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
+
